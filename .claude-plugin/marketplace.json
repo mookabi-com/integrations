@@ -1,0 +1,12 @@
+{
+  "name": "mookabi",
+  "owner": { "name": "Mookabi", "url": "https://mookabi.com" },
+  "description": "Mookabi's plugins for agents",
+  "plugins": [
+    {
+      "name": "mookabi",
+      "source": "./agents",
+      "description": "Connect your agent to Mookabi"
+    }
+  ]
+}
