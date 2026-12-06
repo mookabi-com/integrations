@@ -5,5 +5,8 @@
   "author": { "name": "Mookabi", "url": "https://mookabi.com" },
   "homepage": "https://mookabi.com",
   "repository": "https://github.com/mookabi-com/integrations",
+  "license": "MIT",
+  "keywords": ["search", "recommendations", "personalization", "travel", "mcp"],
+  "privacyPolicyUrl": "https://mookabi.com/privacy.html",
   "mcpServers": "./mcp.json"
 }
